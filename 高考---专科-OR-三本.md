@@ -16,3 +16,6 @@ PS：现在网络安全这一块非常非常缺人，尤其是手机安全，薪
 
 ## 取消三本省份 - 2017
 https://zhidao.baidu.com/question/1515948386649057740.html
+
+## 各省高考改革
+http://www.eol.cn/html/g/2016gkgg/index.shtml
